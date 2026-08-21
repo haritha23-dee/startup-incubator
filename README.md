@@ -83,6 +83,4 @@ flows frontend → backend → Supabase.
 ## Security note
 
 `backend/.env` in this bundle already has real, live Supabase credentials
-(service role key) from your uploaded project. Don't commit this folder to a
-public GitHub repo or share the zip publicly — rotate the key in Supabase if it
-ever leaks.
+(service role key).
