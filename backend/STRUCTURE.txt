@@ -1,0 +1,18 @@
+app/
+  main.py
+  core/
+    config.py
+    supabase_client.py
+  dependencies/
+    auth.py
+  models/
+    schemas.py
+  services/
+    scoring_service.py
+    matching_service.py
+    deck_service.py
+  routers/
+    scoring.py
+    matching.py
+    decks.py
+requirements.txt
